@@ -190,10 +190,11 @@ I also make package-security information accessible through [Socket.dev](https:/
 
 These are live package-level indicators, not claims of certification or guaranteed vulnerability-free dependencies.
 
-## Selected independent projects
+## Independent projects & experiments
 
-A few projects outside the core Majikah ecosystem:
+A few projects outside the core Majikah ecosystem, including independent mathematical and computational experiments:
 
+- **[PPG Engine — Polynomial Permutation Geometry](https://github.com/jedlsf/ppg-engine)** — an experimental TypeScript mathematical engine combining cube-facelet geometry, exact modular polynomial arithmetic, and reversible geometric and algebraic transformations. Features a layered architecture for geometry, polynomial state, and transformations, with immutable state, composition, and undo/redo.
 - **[Majik Blender Edu](https://github.com/jedlsf/majik-blender-edu)** — a Blender add-on and analysis toolkit for recording creative work sessions and helping educators review project activity and submission integrity.
 - **[Majik Runway](https://github.com/jedlsf/majik-runway)** — a financial modelling engine for cash flow, operating runway, and burn-rate scenarios. [Live demo](https://www.thezelijah.world/tools/finance-majik-runway).
 - **[PriceGenie](https://github.com/jedlsf/PriceGenie)** — a cost-based pricing calculator designed to help freelancers, makers, and small businesses reason about sustainable pricing.
