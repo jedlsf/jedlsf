@@ -176,7 +176,7 @@ I also make package-security information accessible through [Socket.dev](https:/
 
 ### TypeScript · npm
 
-[![Majik Signature](https://badge.socket.dev/npm/package/@majikah/majik-signature/2.0.1)](https://socket.dev/npm/package/@majikah/majik-signature)
+[![Majik Signature](https://badge.socket.dev/npm/package/@majikah/majik-signature)](https://socket.dev/npm/package/@majikah/majik-signature)
 [![Majik Key](https://badge.socket.dev/npm/package/@majikah/majik-key)](https://socket.dev/npm/package/@majikah/majik-key)
 [![Majik File](https://badge.socket.dev/npm/package/@majikah/majik-file)](https://socket.dev/npm/package/@majikah/majik-file)
 [![Majik Envelope](https://badge.socket.dev/npm/package/@majikah/majik-envelope)](https://socket.dev/npm/package/@majikah/majik-envelope)
